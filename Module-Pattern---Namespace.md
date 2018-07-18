@@ -123,3 +123,7 @@ EcmaScript5 및 이전 버전은 모듈을 염두해두고 디자인되지 않�
 [깃 문서](https://github.com/codepink/codepink.github.com/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EB%AA%A8%EB%93%88,-%EB%AA%A8%EB%93%88-%ED%8F%AC%EB%A7%B7,-%EB%AA%A8%EB%93%88-%EB%A1%9C%EB%8D%94%EC%99%80-%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC%EC%97%90-%EB%8C%80%ED%95%9C-10%EB%B6%84-%EC%9E%85%EB%AC%B8%EC%84%9C)
 
 에서 원문 확인 가능
+
+Prototype 과 생성자에 대한 글
+--------------
+https://www.zerocho.com/category/JavaScript/post/573c2acf91575c17008ad2fc
