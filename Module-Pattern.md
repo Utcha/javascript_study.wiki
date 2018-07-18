@@ -8,7 +8,7 @@ http://blog.javarouka.me/2012/02/javascripts-pattern-2-module-pattern.html
 
 위 글에서 마지막 예제
 ----------------------
-
+'''javascript
 var spec = {
     url: '/some/path/data',
     callback: function(data) { ... }, // 콜백 지정
@@ -59,7 +59,7 @@ var dataModule = (function(spec) {
 // 데이터 요청
 var rs = dataModule.send();
 console.log(dataModule.getLastCacheId()) // 마지막 요청 아이디
-
+'''
 -----------------------
 
 바로 실행에 대한 궁금증 
