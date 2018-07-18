@@ -13,8 +13,8 @@ var spec = {
     url: '/some/path/data',
     callback: function(data) { ... }, // 콜백 지정
     parser: function jsonParser(data) { ... } // 파서 지정
-};
-// 모듈화. 생성 인자로 객체를 받는다.
+}; // 모듈화. 생성 인자로 객체를 받는다.
+
 // spec 객체를 바탕으로 객체 생성.
 var dataModule = (function(spec) {
     
