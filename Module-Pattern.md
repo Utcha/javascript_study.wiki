@@ -1,6 +1,6 @@
 ### <Module Pattern>
 
-`Namespace`
+Namespace
 
 꽤나 괜찮은 예제
 
@@ -69,10 +69,10 @@ http://beomy.tistory.com/9
 
 자바스크립트 함수 즉시 실행(Immediately-invoked function expression)
 ---------------
+```javascript
 (function () {
     // statements
 })()
-
-
+```
 함수 표현(Function expression)은 함수를 정의하고, 변수에 함수를 저장하고 실행하는 과정을 거칩니다. 하지만 즉시 실행 함수는 함수를 정의하고 바로 실행하여 이러한 과정을 거치지 않는 특징이 있습니다. 함수를 정의하자마자 바로 호출하는 것을 즉시 실행 함수라고 이해하면 편할 것 같습니다.
 -----------------
