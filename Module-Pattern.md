@@ -8,7 +8,7 @@ http://blog.javarouka.me/2012/02/javascripts-pattern-2-module-pattern.html
 
 위 글에서 마지막 예제
 ----------------------
-'''javascript
+'''
 var spec = {
     url: '/some/path/data',
     callback: function(data) { ... }, // 콜백 지정
