@@ -65,3 +65,7 @@ console.log(dataModule.getLastCacheId()) // 마지막 요청 아이디
 바로 실행에 대한 궁금증 
 })(spec) 이부분
 
+http://beomy.tistory.com/9
+
+자바스크립트 함수 즉시 실행(Immediately-invoked function expression)
+---------------
