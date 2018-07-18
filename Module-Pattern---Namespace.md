@@ -76,7 +76,50 @@ http://beomy.tistory.com/9
 ```
 함수 표현(Function expression)은 함수를 정의하고, 변수에 함수를 저장하고 실행하는 과정을 거칩니다. 하지만 즉시 실행 함수는 함수를 정의하고 바로 실행하여 이러한 과정을 거치지 않는 특징이 있습니다. 함수를 정의하자마자 바로 호출하는 것을 즉시 실행 함수라고 이해하면 편할 것 같습니다.
 
+모듈에서 new 사용에대한 궁금증
+--------------
+[깃 문서](https://github.com/codepink/codepink.github.com/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EB%AA%A8%EB%93%88,-%EB%AA%A8%EB%93%88-%ED%8F%AC%EB%A7%B7,-%EB%AA%A8%EB%93%88-%EB%A1%9C%EB%8D%94%EC%99%80-%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC%EC%97%90-%EB%8C%80%ED%95%9C-10%EB%B6%84-%EC%9E%85%EB%AC%B8%EC%84%9C)
+
+위의 글을 참고
+
 Namepace
 -------------
 http://www.nextree.co.kr/p7650/
 여기 글 참고
+
+import export
+--------------
+`export`
+```javascript
+// lib.js
+
+// Export the function
+export function sayHello(){  
+  console.log('Hello');
+}
+
+// Do not export the function
+function somePrivateFunction(){  
+  // ...
+}
+```
+`import`
+```javascript
+import { sayHello } from './lib';
+
+sayHello();  
+// => Hello
+```
+
+호환성
+------------
+그래서 우리는 이미 ES6 모듈 포맷을 사용할 수 있지만, 브라우저에서 코드를 실행하기 전에 Babel과 같은 변환기를 사용해 ES5 모듈 포맷(AMD 또는 CommonJS)으로 코드 변환이 필요하다.
+
+ES5의 모듈 패턴
+EcmaScript5 및 이전 버전은 모듈을 염두해두고 디자인되지 않았다. 시간이 지나면서 개발자들은 자바스크립트의 모듈화 디자인을 시뮬레이션하기 위해 다양한 패턴을 고안해 냈다.
+
+이러한 패턴이 어떻게 생겼는지 아이디어를 제공하기 위해, 즉시 실행 함수 표현식(IIFE, Immediately Invoked Function Expressions) 과 노출식 모듈(Revealing Module) 2가지를 살펴보려고 한다.
+
+[깃 문서](https://github.com/codepink/codepink.github.com/wiki/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EB%AA%A8%EB%93%88,-%EB%AA%A8%EB%93%88-%ED%8F%AC%EB%A7%B7,-%EB%AA%A8%EB%93%88-%EB%A1%9C%EB%8D%94%EC%99%80-%EB%AA%A8%EB%93%88-%EB%B2%88%EB%93%A4%EB%9F%AC%EC%97%90-%EB%8C%80%ED%95%9C-10%EB%B6%84-%EC%9E%85%EB%AC%B8%EC%84%9C)
+
+에서 원문 확인 가능
