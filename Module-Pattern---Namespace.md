@@ -143,3 +143,11 @@ https://www.zerocho.com/category/JavaScript/post/57541bef7dfff917002c4e86
 네가지 패턴들에 대한 글
 ------------
 https://kkd927.github.io/general/web/javascript/2017/04/12/4-JavaScript-Design-Patterns-You-Should-Know.html
+
+생성자 강제 패턴
+------------
+https://joshuajangblog.wordpress.com/tag/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%ED%8C%A8%ED%84%B4/
+
+패턴들에 대해 써놓은 글
+-----------
+http://frontend.diffthink.kr/2016/06/blog-post.html
