@@ -127,3 +127,7 @@ EcmaScript5 및 이전 버전은 모듈을 염두해두고 디자인되지 않�
 Prototype 과 생성자에 대한 글
 --------------
 https://www.zerocho.com/category/JavaScript/post/573c2acf91575c17008ad2fc
+
+싱글톤 패턴을 위한 글
+-------------
+https://www.zerocho.com/category/JavaScript/post/57541bef7dfff917002c4e86
