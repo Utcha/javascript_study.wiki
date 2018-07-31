@@ -139,3 +139,7 @@ https://www.zerocho.com/category/JavaScript/post/57541bef7dfff917002c4e86
 패턴을 크게 정리한 다음
 
 어떤 패턴이 좋을지 왜 그렇게 썼는지 말해줘야 할듯
+
+네가지 패턴들에 대한 글
+------------
+https://kkd927.github.io/general/web/javascript/2017/04/12/4-JavaScript-Design-Patterns-You-Should-Know.html
